@@ -52,3 +52,11 @@ Versioned schemas · Verified provider capabilities · Persistent indexing · Re
 **Understand What Connects.**
 
 [Website](https://manchesystems.pro) · [Official X](https://x.com/MancheSystemsHQ)
+
+## Token contract
+
+- Token: `$MANCHE`
+- Network: Robinhood Chain
+- Contract address: `0xa54ee2ffa869fa5096b54323258cacb7e5982e46`
+
+This is the project-supplied token address, not a deployment address for the experimental evidence registry.
