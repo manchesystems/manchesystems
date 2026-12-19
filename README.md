@@ -57,3 +57,6 @@ Versioned schemas · Verified provider capabilities · Persistent indexing · Re
 
 - Token: `$MNCH`
 - Network: Robinhood Chain
+- Contract address: `0x464c6652e32313040462c94fe40929960a780fcd`
+
+This is the project-supplied token address, not a deployment address for the experimental evidence registry.
